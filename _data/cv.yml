@@ -32,6 +32,10 @@
   toc: true
   type: time_table
   contents:
+    - title: "Trojan Etruscans and the Creation of a New Foundation Story in North Africa"
+      institution: "with Marco Saldaña. 123rd Meeting of the Classical Association of the Middle West and South, Cleveland (OH), March 20"
+      year: 2027
+      selected: true
     - title: "Teaching Late Antiquity (Quickly!): English Etymology Courses"
       institution: "'Late Antique Encounters' Conference, Ghent (Belgium), February 4"
       year: 2027
@@ -69,7 +73,6 @@
     - title: "All Roads Lead to Veii: Using Networks to Contextualize Etruscan Inscriptions in Anagnia"
       institution: "The Connected Past 2025, Coimbra (Portugal), September 19"
       year: 2025
-      selected: true
       download: /assets/files/presentations/all_roads_veii.pdf
     - title: "Issues of Lexical Cognacy Encoding in IE-CoR"
       institution: "with Klaus Kim, Laura McLean, and Muhammad Rehan. 27th International Conference on Historical Linguistics, Santiago (de Chile), August 21"
